@@ -1,0 +1,48 @@
+{
+  "name": "@rivet/admin",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxi dev",
+    "build": "nuxi build",
+    "preview": "nuxi preview",
+    "postinstall": "nuxi prepare",
+    "typecheck": "nuxi typecheck",
+    "test": "vitest run --passWithNoTests",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage --passWithNoTests"
+  },
+  "dependencies": {
+    "@rivet/assets": "workspace:*",
+    "@rivet/database": "workspace:*",
+    "@rivet/nuxt": "workspace:*",
+    "@rivet/prose": "workspace:*",
+    "@rivet/schema": "workspace:*",
+    "@rivet/theme": "workspace:*",
+    "@rivet/utils": "workspace:*",
+    "@zoobzio/nuxt": "catalog:",
+    "@zoobzio/vue": "catalog:",
+    "bezoar": "catalog:",
+    "h3": "catalog:",
+    "nitropack": "catalog:",
+    "nuxt": "catalog:",
+    "untheme": "catalog:",
+    "vue": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@nuxt/kit": "catalog:",
+    "@rivet/toolbox": "workspace:*",
+    "@vitejs/plugin-vue": "catalog:",
+    "@vitest/coverage-v8": "catalog:",
+    "@vue/test-utils": "catalog:",
+    "happy-dom": "catalog:",
+    "reka-ui": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:",
+    "vue-tsc": "catalog:"
+  },
+  "engines": {
+    "node": "24.x"
+  }
+}

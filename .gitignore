@@ -1,0 +1,28 @@
+# Nuxt
+.nuxt
+.output
+.data
+
+# Test coverage
+.coverage
+
+# Vercel CLI
+.vercel
+
+# Turborepo
+.turbo
+
+# Dependencies
+node_modules
+
+# Logs
+*.log
+
+# Env
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+

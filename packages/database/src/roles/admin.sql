@@ -1,0 +1,1 @@
+-- What the admin app may do: grant it the reads and writes its queries need.

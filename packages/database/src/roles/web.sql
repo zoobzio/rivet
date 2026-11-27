@@ -1,0 +1,1 @@
+-- What the site may do: grant it the reads its queries need.

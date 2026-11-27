@@ -1,0 +1,31 @@
+{
+  "name": "@rivet/icons",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./.output/index.d.mts",
+      "import": "./.output/index.mjs"
+    },
+    "./*.svg": "./.output/*.svg",
+    "./*": {
+      "types": "./.output/*.d.mts",
+      "import": "./.output/*.mjs"
+    }
+  },
+  "scripts": {
+    "build": "icon-sheets build",
+    "prepare": "icon-sheets build",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": {
+    "@zoobzio/icons": "catalog:",
+    "icon-sheets": "catalog:"
+  },
+  "devDependencies": {
+    "@icon-sheets/kit": "catalog:",
+    "@iconify-json/lucide": "catalog:",
+    "vitest": "catalog:"
+  }
+}

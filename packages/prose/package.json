@@ -1,0 +1,31 @@
+{
+  "name": "@rivet/prose",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./.output/index.d.mts",
+      "import": "./.output/index.mjs"
+    },
+    "./bundles": {
+      "types": "./.output/bundles.d.mts",
+      "import": "./.output/bundles.mjs"
+    }
+  },
+  "scripts": {
+    "build": "prosary build",
+    "prepare": "prosary build",
+    "test": "vitest run --passWithNoTests"
+  },
+  "dependencies": {
+    "@prosary/kit": "catalog:",
+    "@prosary/parse": "catalog:",
+    "@zoobzio/prose": "catalog:",
+    "prosary": "catalog:",
+    "rehype-slug": "catalog:"
+  },
+  "devDependencies": {
+    "vitest": "catalog:"
+  }
+}

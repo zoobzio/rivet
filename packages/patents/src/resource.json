@@ -1,0 +1,6 @@
+{
+  "resource": "https://admin.rivet.example",
+  "authorization_servers": ["https://accounts.google.com"],
+  "scopes_supported": [],
+  "bearer_methods_supported": ["header"]
+}

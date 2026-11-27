@@ -1,0 +1,10 @@
+{
+  "name": {
+    "defaultMessage": "Rivet",
+    "description": "The site's name: the default page title."
+  },
+  "description": {
+    "defaultMessage": "Rivet",
+    "description": "The default meta description, shown by search engines."
+  }
+}
